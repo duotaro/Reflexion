@@ -1,0 +1,23 @@
+[
+  {
+    "id": "score-001",
+    "name": "quality",
+    "value": 4.5,
+    "traceId": "trace-001",
+    "comment": "Accurate response"
+  },
+  {
+    "id": "score-002",
+    "name": "quality",
+    "value": 2.0,
+    "traceId": "trace-002",
+    "comment": "Failed to produce output"
+  },
+  {
+    "id": "score-003",
+    "name": "relevance",
+    "value": 5.0,
+    "traceId": "trace-003",
+    "comment": null
+  }
+]

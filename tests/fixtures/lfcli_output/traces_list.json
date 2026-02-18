@@ -1,0 +1,35 @@
+[
+  {
+    "id": "trace-001",
+    "name": "chat-completion",
+    "status": "OK",
+    "input": "What is the capital of France?",
+    "output": "The capital of France is Paris.",
+    "startTime": "2026-02-17T10:00:00.000Z",
+    "endTime": "2026-02-17T10:00:02.500Z",
+    "latency": 2.5,
+    "totalCost": 0.003
+  },
+  {
+    "id": "trace-002",
+    "name": "chat-completion",
+    "status": "ERROR",
+    "input": "Translate this to French: Hello",
+    "output": null,
+    "startTime": "2026-02-17T10:05:00.000Z",
+    "endTime": "2026-02-17T10:05:05.000Z",
+    "latency": 5.0,
+    "totalCost": 0.001
+  },
+  {
+    "id": "trace-003",
+    "name": "summarize",
+    "status": "OK",
+    "input": "Summarize this article...",
+    "output": "The article discusses...",
+    "startTime": "2026-02-17T11:00:00.000Z",
+    "endTime": "2026-02-17T11:00:01.200Z",
+    "latency": 1.2,
+    "totalCost": 0.005
+  }
+]

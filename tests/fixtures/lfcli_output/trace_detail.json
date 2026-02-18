@@ -1,0 +1,38 @@
+{
+  "id": "trace-001",
+  "name": "chat-completion",
+  "status": "OK",
+  "input": "What is the capital of France?",
+  "output": "The capital of France is Paris.",
+  "startTime": "2026-02-17T10:00:00.000Z",
+  "endTime": "2026-02-17T10:00:02.500Z",
+  "latency": 2.5,
+  "totalCost": 0.003,
+  "observations": [
+    {
+      "id": "obs-001",
+      "traceId": "trace-001",
+      "name": "llm-call",
+      "type": "GENERATION",
+      "startTime": "2026-02-17T10:00:00.100Z",
+      "endTime": "2026-02-17T10:00:02.400Z",
+      "input": "What is the capital of France?",
+      "output": "The capital of France is Paris.",
+      "model": "claude-sonnet-4-5-20250929",
+      "usage": {
+        "inputTokens": 15,
+        "outputTokens": 20,
+        "totalTokens": 35
+      }
+    }
+  ],
+  "scores": [
+    {
+      "id": "score-001",
+      "name": "quality",
+      "value": 4.5,
+      "traceId": "trace-001",
+      "comment": "Accurate response"
+    }
+  ]
+}
